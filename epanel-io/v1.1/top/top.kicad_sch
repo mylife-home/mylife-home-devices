@@ -2054,7 +2054,7 @@
     (property "Reference" "R1" (id 0) (at 222.758 254.3615 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
-    (property "Value" "10KΩ" (id 1) (at 222.758 257.1366 0)
+    (property "Value" "56KΩ" (id 1) (at 222.758 257.1366 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
     (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (id 2) (at 222.758 255.27 90)
@@ -2280,7 +2280,7 @@
     (in_bom yes) (on_board yes) (fields_autoplaced)
     (uuid 7e2ced6e-9a2b-4429-83c2-80fc596da968)
     (property "Reference" "R2" (id 0) (at 271.78 247.7475 90))
-    (property "Value" "33KΩ/0.5W" (id 1) (at 271.78 250.5226 90))
+    (property "Value" "100KΩ/0.5W" (id 1) (at 271.78 250.5226 90))
     (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (id 2) (at 271.78 250.952 90)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -2314,7 +2314,7 @@
     (in_bom yes) (on_board yes) (fields_autoplaced)
     (uuid 8cdb5243-49e2-44aa-b411-9a20ab288528)
     (property "Reference" "R3" (id 0) (at 271.78 257.9075 90))
-    (property "Value" "33KΩ/0.5W" (id 1) (at 271.78 260.6826 90))
+    (property "Value" "100KΩ/0.5W" (id 1) (at 271.78 260.6826 90))
     (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (id 2) (at 271.78 261.112 90)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -3218,13 +3218,13 @@
       (reference "J7") (unit 1) (value "Conn_01x04_Female") (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
     )
     (path "/182edb91-4f31-45c9-9848-a5d8335a4bc6"
-      (reference "R1") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
+      (reference "R1") (unit 1) (value "56KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/7e2ced6e-9a2b-4429-83c2-80fc596da968"
-      (reference "R2") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R2") (unit 1) (value "100KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/8cdb5243-49e2-44aa-b411-9a20ab288528"
-      (reference "R3") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R3") (unit 1) (value "100KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/80ac0b57-0388-409c-bf8b-2ee44690ae03/b0bcac91-b6ad-4247-a3c0-50427a6e5df7"
       (reference "R4") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -3242,10 +3242,10 @@
       (reference "R8") (unit 1) (value "22KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/f24ad0dc-c9e5-4464-bfef-4c5f9dbad646/8a3123a2-5014-47e5-9edb-2d771f599152"
-      (reference "R9") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R9") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/f24ad0dc-c9e5-4464-bfef-4c5f9dbad646/490f01e3-8a5e-4fd4-a439-acc10964e599"
-      (reference "R10") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R10") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/8f3b6804-748e-4e89-8511-703e09a301cd/b0bcac91-b6ad-4247-a3c0-50427a6e5df7"
       (reference "R11") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -3263,10 +3263,10 @@
       (reference "R15") (unit 1) (value "22KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/7b4c06ee-cab1-4ee9-a7b3-9ce3fe2c3a1f/8a3123a2-5014-47e5-9edb-2d771f599152"
-      (reference "R16") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R16") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/7b4c06ee-cab1-4ee9-a7b3-9ce3fe2c3a1f/490f01e3-8a5e-4fd4-a439-acc10964e599"
-      (reference "R17") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R17") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/a26cf87b-9768-48c3-851a-b9ed9277d5e5/b0bcac91-b6ad-4247-a3c0-50427a6e5df7"
       (reference "R18") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -3284,10 +3284,10 @@
       (reference "R22") (unit 1) (value "22KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/7c17657f-f6e9-44b4-ba20-9f25636c2cc0/8a3123a2-5014-47e5-9edb-2d771f599152"
-      (reference "R23") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R23") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/7c17657f-f6e9-44b4-ba20-9f25636c2cc0/490f01e3-8a5e-4fd4-a439-acc10964e599"
-      (reference "R24") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R24") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/dfb228fe-4596-4fec-9506-e3963742679b/b0bcac91-b6ad-4247-a3c0-50427a6e5df7"
       (reference "R25") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -3305,10 +3305,10 @@
       (reference "R29") (unit 1) (value "22KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/51caec44-41e5-4277-9759-3215267afd39/8a3123a2-5014-47e5-9edb-2d771f599152"
-      (reference "R30") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R30") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/51caec44-41e5-4277-9759-3215267afd39/490f01e3-8a5e-4fd4-a439-acc10964e599"
-      (reference "R31") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R31") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/b89aa4fe-9fa2-4834-bb00-bfd2c00aa93f/b0bcac91-b6ad-4247-a3c0-50427a6e5df7"
       (reference "R32") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -3326,10 +3326,10 @@
       (reference "R36") (unit 1) (value "22KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/f5d1dcf9-f283-40e7-9bb0-08d2cabfe4ec/8a3123a2-5014-47e5-9edb-2d771f599152"
-      (reference "R37") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R37") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/f5d1dcf9-f283-40e7-9bb0-08d2cabfe4ec/490f01e3-8a5e-4fd4-a439-acc10964e599"
-      (reference "R38") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R38") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/2df01764-fcba-4188-ba20-ce41cd15be8a/b0bcac91-b6ad-4247-a3c0-50427a6e5df7"
       (reference "R39") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -3347,10 +3347,10 @@
       (reference "R43") (unit 1) (value "22KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/283067dc-22f8-46a9-b181-d73370aa54e6/8a3123a2-5014-47e5-9edb-2d771f599152"
-      (reference "R44") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R44") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/283067dc-22f8-46a9-b181-d73370aa54e6/490f01e3-8a5e-4fd4-a439-acc10964e599"
-      (reference "R45") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R45") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/75b76e1f-225a-4bb3-828b-e9cd870687ac/b0bcac91-b6ad-4247-a3c0-50427a6e5df7"
       (reference "R46") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -3368,10 +3368,10 @@
       (reference "R50") (unit 1) (value "22KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/67bc5427-ba73-4c83-b8d2-cf9976db168f/8a3123a2-5014-47e5-9edb-2d771f599152"
-      (reference "R51") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R51") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/67bc5427-ba73-4c83-b8d2-cf9976db168f/490f01e3-8a5e-4fd4-a439-acc10964e599"
-      (reference "R52") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R52") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/4e1e147b-ad21-49f7-a502-6577949d97f8/b0bcac91-b6ad-4247-a3c0-50427a6e5df7"
       (reference "R53") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -3389,10 +3389,10 @@
       (reference "R57") (unit 1) (value "22KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/5f94fd4e-8c63-43dd-a546-d97fd3b3c4d8/8a3123a2-5014-47e5-9edb-2d771f599152"
-      (reference "R58") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R58") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/5f94fd4e-8c63-43dd-a546-d97fd3b3c4d8/490f01e3-8a5e-4fd4-a439-acc10964e599"
-      (reference "R59") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R59") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/8fed0c2c-e08d-456d-9375-242ac43180b3/b0bcac91-b6ad-4247-a3c0-50427a6e5df7"
       (reference "R60") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -3410,10 +3410,10 @@
       (reference "R64") (unit 1) (value "22KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/e27d344b-6068-45af-bb85-f5581bbe7992/8a3123a2-5014-47e5-9edb-2d771f599152"
-      (reference "R65") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R65") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/e27d344b-6068-45af-bb85-f5581bbe7992/490f01e3-8a5e-4fd4-a439-acc10964e599"
-      (reference "R66") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R66") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/e9387514-21d4-480b-a971-cb1b92d88689/b0bcac91-b6ad-4247-a3c0-50427a6e5df7"
       (reference "R67") (unit 1) (value "10KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -3431,10 +3431,10 @@
       (reference "R71") (unit 1) (value "22KΩ") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/6c7c88c2-4eb0-405d-bb59-4261fde23954/8a3123a2-5014-47e5-9edb-2d771f599152"
-      (reference "R72") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R72") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/6c7c88c2-4eb0-405d-bb59-4261fde23954/490f01e3-8a5e-4fd4-a439-acc10964e599"
-      (reference "R73") (unit 1) (value "33KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
+      (reference "R73") (unit 1) (value "47KΩ/0.5W") (footprint "Resistor_SMD:R_0805_2012Metric")
     )
     (path "/547d4158-ddba-4752-97f0-70d1b9e258cb"
       (reference "U1") (unit 1) (value "Pico") (footprint "Custom:RPI_Pico_pinout")
