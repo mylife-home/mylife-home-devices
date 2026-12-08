@@ -46,6 +46,8 @@
 - Boitier aéré :
   - CNMB/6V/2 https://fr.rs-online.com/web/p/boitiers-rail-din/7495913
   - CNMB/6V/KIT https://fr.rs-online.com/web/p/boitiers-rail-din/7495840
+- MOSFET : C693297 (VBsemi, IRF830 rebadgé, plusieurs morts à la livraison) -> C3288152
+  (Vishay IRF830STRLPBF), même TO-263, aucun changement de PCB
 - Borniers enfichables :
   - Bornier 3 voies : https://fr.farnell.com/phoenix-contact/1792252/fiche-male-90deg-ci-3v-5-08mm/dp/3705456
   - Base 3 voies : https://fr.farnell.com/en-FR/phoenix-contact/mstb-2-5-3-g-5-08/terminal-block-header-3pos-r-a/dp/2671262
