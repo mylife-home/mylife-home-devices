@@ -101,6 +101,35 @@ Two ways to change a design, to be chosen explicitly per task:
 - **Migrate to KiCad 8** and edit normally. Honest big diff, one-time cost per
   project, and the file can no longer be opened by an older KiCad.
 
+## Known trap: CRLF
+
+The KiCad files in this repo use CRLF line endings. A Python script that reads
+them as text and writes them back produces LF, so git reports every line of the
+file as changed and the real edit is impossible to review. Edit in binary mode,
+or convert back afterwards:
+
+```
+python3 -c "d=open(f,'rb').read().replace(b'\r\n',b'\n').replace(b'\n',b'\r\n');open(f,'wb').write(d)"
+```
+
+Check with `git diff --numstat` against `git diff -w --numstat`: the two counts
+must agree.
+
+## Datasheets
+
+Phoenix, Farnell, TME, RS, Octopart and LCSC all return 403 or time out for
+automated fetches of their product pages. Farnell's PDF host does serve the
+real Phoenix datasheet, with a long timeout, which carries the dimensional
+drawing and the full list of mating parts:
+
+```
+curl -L --connect-timeout 60 --max-time 300 https://www.farnell.com/datasheets/<id>.pdf
+```
+
+The `<id>` is on the Farnell product page. Read the result with `pdftotext
+-layout` for the tables, and crop the drawing with
+`pdftoppm -png -r 500 -f <page> -l <page> -x .. -y .. -W .. -H ..`.
+
 ## Known trap: ERC noise
 
 Two warning classes are expected on these files and are not defects:
@@ -115,29 +144,18 @@ Real findings to act on are `pin_not_connected`, `pin_not_driven`,
 `power_pin_not_driven` (usually a missing `PWR_FLAG`) and everything DRC
 reports.
 
-## Current work
+## Editing values by hand
 
-### 1. ePanel IO v1.1
+Hand-editing the KiCad 6 S-expression keeps the files openable in KiCad 6 and
+the diff readable, instead of letting kicad-cli migrate the format.
 
-The resistor values that caused the overheating are changed, by hand-editing
-the KiCad 6 S-expression so the files still open in KiCad 6 and the diff stays
-readable. The reasoning and the numbers are in `epanel-io/README.md`, in
-French, under "V1.1 / Modifications electriques".
-
-Each value lives in two places that must stay consistent: the symbol's `Value`
+A value lives in two places that must stay consistent: the symbol's `Value`
 property in the sheet file, and the per-instance entry in the root sheet's
 `symbol_instances` table, keyed by `/<sheet-uuid>/<symbol-uuid>`. A
 hierarchical sheet used ten times holds its value once, so editing
 `output.kicad_sch` changes all ten channels. The PCB carries the same value as
-`fp_text value` on the `F.Fab` layer, which is synced too.
+`fp_text value` on the `F.Fab` layer, and an `LCSC` property per footprint.
+Sync them all, then export the BOM and read it back.
 
-Still open: a ventilated enclosure (CNMB/6V/2) and pluggable Phoenix terminal
-blocks on the bottom board. Both are mechanical and touch copper, unlike the
-value changes.
-
-### 2. ePanel Energy Monitor voltage sensor
-
-The voltage sensor on the board in service reads about 7 V instead of mains
-voltage. Suspected dead transformer, possibly from an inappropriate load on
-its secondary. To be diagnosed before deciding between a repair and a new
-revision.
+Project state does not belong here. Each device's own `README.md` is its design
+journal, in French, as terse bullets.
