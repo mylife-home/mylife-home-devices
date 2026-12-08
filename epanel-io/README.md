@@ -46,6 +46,9 @@
 - Boitier aéré :
   - CNMB/6V/2 https://fr.rs-online.com/web/p/boitiers-rail-din/7495913
   - CNMB/6V/KIT https://fr.rs-online.com/web/p/boitiers-rail-din/7495840
+  - V = aéré des deux côtés, /2 = ouvertures borniers des deux côtés
+  - Position horizontale A = 86.5 x 103 mm, soit exactement le contour actuel : la carte ne peut pas grandir
+  - Hauteur libre au-dessus de la carte A : 30.1 mm (corps bornier 8.6 mm, fiche enfichée 15 mm)
 - MOSFET : C693297 (VBsemi, IRF830 rebadgé, plusieurs morts à la livraison) -> C3288152
   (Vishay IRF830STRLPBF), même TO-263, aucun changement de PCB
 - Borniers enfichables :

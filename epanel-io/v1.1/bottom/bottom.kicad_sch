@@ -1879,7 +1879,7 @@
     (uuid fd7308b4-62ce-4cd1-99bf-db5f67e7941b)
   )
 
-  (symbol (lib_id "Connector:Screw_Terminal_01x03") (at 347.98 71.12 0) (unit 1)
+  (symbol (lib_id "Connector:Screw_Terminal_01x03") (at 347.98 71.12 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid 02b7b19f-5b9e-46a4-bfa9-c1ef8d35ae97)
     (property "Reference" "J12" (id 0) (at 346.71 63.5 0)
@@ -1888,7 +1888,7 @@
     (property "Value" "Screw_Terminal_01x03" (id 1) (at 337.82 66.04 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "TerminalBlock:TerminalBlock_bornier-3_P5.08mm" (id 2) (at 347.98 71.12 0)
+    (property "Footprint" "mylife-footprints:Phoenix_MSTB_2.5_3-G-5.08" (id 2) (at 347.98 71.12 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 347.98 71.12 0)
@@ -1931,7 +1931,7 @@
     (property "Value" "Screw_Terminal_01x05" (id 1) (at 234.95 43.18 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "TerminalBlock:TerminalBlock_bornier-5_P5.08mm" (id 2) (at 245.11 50.8 0)
+    (property "Footprint" "mylife-footprints:Phoenix_MSTB_2.5_5-G-5.08" (id 2) (at 245.11 50.8 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 245.11 50.8 0)
@@ -1962,7 +1962,7 @@
     (pin "5" (uuid a2e95dcd-1a02-460f-b10f-15c2a94eaa52))
   )
 
-  (symbol (lib_id "Connector:Screw_Terminal_01x05") (at 138.43 73.66 0) (unit 1)
+  (symbol (lib_id "Connector:Screw_Terminal_01x05") (at 138.43 73.66 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid 1fcd1f49-cba8-4f1d-87a7-607c78ba3cff)
     (property "Reference" "J4" (id 0) (at 137.16 63.5 0)
@@ -1971,7 +1971,7 @@
     (property "Value" "Screw_Terminal_01x05" (id 1) (at 128.27 66.04 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "TerminalBlock:TerminalBlock_bornier-5_P5.08mm" (id 2) (at 138.43 73.66 0)
+    (property "Footprint" "mylife-footprints:Phoenix_MSTB_2.5_5-G-5.08" (id 2) (at 138.43 73.66 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 138.43 73.66 0)
@@ -2073,7 +2073,7 @@
     (property "Value" "Screw_Terminal_01x03" (id 1) (at 337.82 43.18 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "TerminalBlock:TerminalBlock_bornier-3_P5.08mm" (id 2) (at 347.98 48.26 0)
+    (property "Footprint" "mylife-footprints:Phoenix_MSTB_2.5_3-G-5.08" (id 2) (at 347.98 48.26 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 347.98 48.26 0)
@@ -2504,7 +2504,7 @@
     (pin "3" (uuid dde0e8b0-640d-46b0-8c97-cc9ba3d58e1a))
   )
 
-  (symbol (lib_id "Connector:Screw_Terminal_01x05") (at 245.11 73.66 0) (unit 1)
+  (symbol (lib_id "Connector:Screw_Terminal_01x05") (at 245.11 73.66 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes)
     (uuid ec8d2e7b-7824-471a-b595-e31dc0fcf576)
     (property "Reference" "J8" (id 0) (at 243.84 63.5 0)
@@ -2513,7 +2513,7 @@
     (property "Value" "Screw_Terminal_01x05" (id 1) (at 234.95 66.04 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "TerminalBlock:TerminalBlock_bornier-5_P5.08mm" (id 2) (at 245.11 73.66 0)
+    (property "Footprint" "mylife-footprints:Phoenix_MSTB_2.5_5-G-5.08" (id 2) (at 245.11 73.66 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 245.11 73.66 0)
@@ -2535,7 +2535,7 @@
     (property "Value" "Screw_Terminal_01x05" (id 1) (at 128.27 43.18 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "TerminalBlock:TerminalBlock_bornier-5_P5.08mm" (id 2) (at 138.43 50.8 0)
+    (property "Footprint" "mylife-footprints:Phoenix_MSTB_2.5_5-G-5.08" (id 2) (at 138.43 50.8 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 138.43 50.8 0)
@@ -2645,10 +2645,10 @@
       (reference "J2") (unit 1) (value "Conn_01x08_Male") (footprint "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
     )
     (path "/f22c7d68-88f5-41e1-a9b2-c464f56379b5"
-      (reference "J3") (unit 1) (value "Screw_Terminal_01x05") (footprint "TerminalBlock:TerminalBlock_bornier-5_P5.08mm")
+      (reference "J3") (unit 1) (value "Screw_Terminal_01x05") (footprint "mylife-footprints:Phoenix_MSTB_2.5_5-G-5.08")
     )
     (path "/1fcd1f49-cba8-4f1d-87a7-607c78ba3cff"
-      (reference "J4") (unit 1) (value "Screw_Terminal_01x05") (footprint "TerminalBlock:TerminalBlock_bornier-5_P5.08mm")
+      (reference "J4") (unit 1) (value "Screw_Terminal_01x05") (footprint "mylife-footprints:Phoenix_MSTB_2.5_5-G-5.08")
     )
     (path "/d417e6f9-8dd6-4709-89c8-ebe75b821c1f"
       (reference "J5") (unit 1) (value "Conn_01x05_Male") (footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
@@ -2657,10 +2657,10 @@
       (reference "J6") (unit 1) (value "Conn_01x08_Male") (footprint "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
     )
     (path "/0f2dc304-fd6f-438e-91f9-3d13b74f5e49"
-      (reference "J7") (unit 1) (value "Screw_Terminal_01x05") (footprint "TerminalBlock:TerminalBlock_bornier-5_P5.08mm")
+      (reference "J7") (unit 1) (value "Screw_Terminal_01x05") (footprint "mylife-footprints:Phoenix_MSTB_2.5_5-G-5.08")
     )
     (path "/ec8d2e7b-7824-471a-b595-e31dc0fcf576"
-      (reference "J8") (unit 1) (value "Screw_Terminal_01x05") (footprint "TerminalBlock:TerminalBlock_bornier-5_P5.08mm")
+      (reference "J8") (unit 1) (value "Screw_Terminal_01x05") (footprint "mylife-footprints:Phoenix_MSTB_2.5_5-G-5.08")
     )
     (path "/2c70f838-3ede-4e54-95af-d043bc1dd9ff"
       (reference "J9") (unit 1) (value "Conn_01x04_Male") (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -2669,10 +2669,10 @@
       (reference "J10") (unit 1) (value "Conn_01x04_Male") (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
     )
     (path "/35a1d5a8-2f60-4ae5-8f85-03d73a62e013"
-      (reference "J11") (unit 1) (value "Screw_Terminal_01x03") (footprint "TerminalBlock:TerminalBlock_bornier-3_P5.08mm")
+      (reference "J11") (unit 1) (value "Screw_Terminal_01x03") (footprint "mylife-footprints:Phoenix_MSTB_2.5_3-G-5.08")
     )
     (path "/02b7b19f-5b9e-46a4-bfa9-c1ef8d35ae97"
-      (reference "J12") (unit 1) (value "Screw_Terminal_01x03") (footprint "TerminalBlock:TerminalBlock_bornier-3_P5.08mm")
+      (reference "J12") (unit 1) (value "Screw_Terminal_01x03") (footprint "mylife-footprints:Phoenix_MSTB_2.5_3-G-5.08")
     )
     (path "/fb7abf49-27cd-4c26-ba3a-f5fee1af179c"
       (reference "J13") (unit 1) (value "Conn_01x05_Male") (footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
