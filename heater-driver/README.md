@@ -5,6 +5,8 @@
 - Piloter le radiateur le plus finement possible
 - Radiateur SDB + SDBP
 - Intégré ESPHome
+- Capteur temperature
+- Capteur humidité
 
 ## Design
 
