@@ -60,9 +60,23 @@
 |<img src="v1.1/pictures/installed-overall.jpg" width="300">|<img src="v1.1/pictures/installed-zoom.jpg" width="300">||
 |<img src="v1.1/pictures/connected-overall.jpg" width="300">|<img src="v1.1/pictures/connected-zoom.jpg" width="300">||
 
+### Remplacement T1 (2026/12)
+
+- BLOCK VB 0,35/1/6 -> VB 0,5/1/6 https://www.reichelt.com/fr/fr/shop/produit/transformateur_0_5_va_6_v_83_ma-27302
+- mieux : noyau deux fois plus gros (EE 20/10,5 au lieu de EE 20/6,1), 1.1W à vide au lieu de 1.3W, donc plus de marge thermique et contre la saturation si le secteur est haut
+- même pinout, même empreinte : broches 0.6mm, entraxe 15/15/5, 22 x 22.7mm. Seule différence la hauteur, 15 -> 19mm, et il y a 2-3cm de libre au dessus
+
+Procédure :
+- dessouder l'ancien, monter le neuf. Brochage asymétrique, un seul sens possible
+- remettre le secteur, mesurer J3 et J4 en même temps
+- si J3 > 10V, ajouter ~330Ω 0.5W entre pin3 et pin4 : l'ADC sature à 10.89V RMS
+- mesurer tension sur J3 et J4, et calculer la valeur dans v_transfo_sec (substitutions de esp-home-epanel.yaml), reflasher
+
 ### Notes:
 
 - plus de résistances 200Ω en stock, donc remplacement par une 220Ω. L'intensité max pour 10A pass de 10.5 à 9.5
+- 2024-06-09 : T1 mort. Secondaire (J3) à 0V, primaire (J4) toujours à 230V. Les 15 CT continuent de fonctionner, seule la voie tension est perdue. Boursouflure brune sur le capot au dessus du primaire : spires en court-circuit
+- secteur relevé à ~249V d'octobre 2023 à mai 2024, cause probable. A confirmer une fois le capteur réétalonné
 
 ## V1
 
