@@ -57,6 +57,16 @@
   - Bornier 5 voies : https://fr.farnell.com/phoenix-contact/1792278/fiche-male-90deg-ci-5v-5-08mm/dp/3705470
   - Base 5 voies : https://fr.farnell.com/phoenix-contact/1759046/bornier-header-5-voies-90-traversant/dp/2671264
 
+### Commande, 2 boîtiers
+
+- JLCPCB `v1.1/bottom/order/` : 5 PCB, 2 assemblés
+- JLCPCB `v1.1/top/order/` : 5 PCB, 2 assemblés
+- Farnell 2671264 : 8 bases 5 voies
+- Farnell 3705470 : 8 fiches 5 voies
+- Farnell 2671262 : 4 bases 3 voies
+- Farnell 3705456 : 4 fiches 3 voies
+- RS 7495840 : 2 CNMB/6V/KIT
+
 ### Modifications électriques
 
 Chauffe de juillet 2025 : valeurs uniquement, PCB et firmware inchangés.
