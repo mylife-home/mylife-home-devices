@@ -41,16 +41,61 @@
 
 ## V1.1
 
+### Wiring
+
+- IO de gauche à droite : 0,1,2,3, 8,9, 4,5,6,7
+- ZC sur 8,9
+- Vue 3D de la carte bottom, orientation identique à celle de la v1
+
+![](v1.1/wiring.png)
+
+### Top
+
+![](v1.1/schematic-top.png)
+![](v1.1/schematic-top-input.png)
+![](v1.1/schematic-top-output.png)
+
+### Bottom
+
+![](v1.1/schematic-bottom.png)
+
+### Commande, 2 boîtiers
+
+- JLCPCB `v1.1/bottom/order/` : 5 PCB, 2 assemblés
+- JLCPCB `v1.1/top/order/` : 5 PCB, 2 assemblés
+- Farnell 2671264 : 8 bases 5 voies
+- Farnell 3705470 : 8 fiches 5 voies
+- Farnell 2671262 : 4 bases 3 voies
+- Farnell 3705456 : 4 fiches 3 voies
+- RS 7495840 : 2 CNMB/6V/KIT
+
 ### Materiel :
 
 - Boitier aéré :
   - CNMB/6V/2 https://fr.rs-online.com/web/p/boitiers-rail-din/7495913
   - CNMB/6V/KIT https://fr.rs-online.com/web/p/boitiers-rail-din/7495840
+  - V = aéré des deux côtés, /2 = ouvertures borniers des deux côtés
+  - Position horizontale A = 86.5 x 103 mm, soit exactement le contour actuel : la carte ne peut pas grandir
+  - Hauteur libre au-dessus de la carte A : 30.1 mm (corps bornier 8.6 mm, fiche enfichée 15 mm)
+- MOSFET : C693297 (VBsemi, IRF830 rebadgé, plusieurs morts à la livraison) -> C3288152
+  (Vishay IRF830STRLPBF), même TO-263, aucun changement de PCB
 - Borniers enfichables :
   - Bornier 3 voies : https://fr.farnell.com/phoenix-contact/1792252/fiche-male-90deg-ci-3v-5-08mm/dp/3705456
   - Base 3 voies : https://fr.farnell.com/en-FR/phoenix-contact/mstb-2-5-3-g-5-08/terminal-block-header-3pos-r-a/dp/2671262
   - Bornier 5 voies : https://fr.farnell.com/phoenix-contact/1792278/fiche-male-90deg-ci-5v-5-08mm/dp/3705470
   - Base 5 voies : https://fr.farnell.com/phoenix-contact/1759046/bornier-header-5-voies-90-traversant/dp/2671264
+
+### Modifications électriques
+
+Chauffe de juillet 2025 : valeurs uniquement, PCB et firmware inchangés.
+
+- R1 : 10KΩ -> 56KΩ (pull-up ZC), dissipation négligeable dans les deux cas
+- R2, R3 : 33KΩ -> 100KΩ (pont secteur ZC), 0.40W -> 0.13W chacune
+- R9, R10 et équivalents, 10 sorties : 33KΩ -> 47KΩ (alim de grille), 0.20W -> 0.14W chacune
+- R8 gardé à 22KΩ : il décharge la grille, l'augmenter allongerait le passage en zone linéaire du MOSFET (Q3/Q4 et Q5/Q6 déjà morts une fois)
+- Entrées inchangées : boutons poussoirs donc ouvertes presque tout le temps, pas de chauffe permanente, et baisser leur courant les rendrait 3x plus sensibles aux fuites (voyant néon, long câble)
+
+Dissipation permanente ~4.8W -> ~3.1W, point le plus chaud divisé par 3.
 
 ### Observations V1 19 Juillet 2025 sur V1
 
