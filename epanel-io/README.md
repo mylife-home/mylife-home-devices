@@ -41,6 +41,34 @@
 
 ## V1.1
 
+### Wiring
+
+- IO de gauche à droite : 0,1,2,3, 8,9, 4,5,6,7
+- ZC sur 8,9
+- Vue 3D de la carte bottom, orientation identique à celle de la v1
+
+![](v1.1/wiring.png)
+
+### Top
+
+![](v1.1/schematic-top.png)
+![](v1.1/schematic-top-input.png)
+![](v1.1/schematic-top-output.png)
+
+### Bottom
+
+![](v1.1/schematic-bottom.png)
+
+### Commande, 2 boîtiers
+
+- JLCPCB `v1.1/bottom/order/` : 5 PCB, 2 assemblés
+- JLCPCB `v1.1/top/order/` : 5 PCB, 2 assemblés
+- Farnell 2671264 : 8 bases 5 voies
+- Farnell 3705470 : 8 fiches 5 voies
+- Farnell 2671262 : 4 bases 3 voies
+- Farnell 3705456 : 4 fiches 3 voies
+- RS 7495840 : 2 CNMB/6V/KIT
+
 ### Materiel :
 
 - Boitier aéré :
@@ -56,16 +84,6 @@
   - Base 3 voies : https://fr.farnell.com/en-FR/phoenix-contact/mstb-2-5-3-g-5-08/terminal-block-header-3pos-r-a/dp/2671262
   - Bornier 5 voies : https://fr.farnell.com/phoenix-contact/1792278/fiche-male-90deg-ci-5v-5-08mm/dp/3705470
   - Base 5 voies : https://fr.farnell.com/phoenix-contact/1759046/bornier-header-5-voies-90-traversant/dp/2671264
-
-### Commande, 2 boîtiers
-
-- JLCPCB `v1.1/bottom/order/` : 5 PCB, 2 assemblés
-- JLCPCB `v1.1/top/order/` : 5 PCB, 2 assemblés
-- Farnell 2671264 : 8 bases 5 voies
-- Farnell 3705470 : 8 fiches 5 voies
-- Farnell 2671262 : 4 bases 3 voies
-- Farnell 3705456 : 4 fiches 3 voies
-- RS 7495840 : 2 CNMB/6V/KIT
 
 ### Modifications électriques
 
