@@ -6507,7 +6507,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C966149.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C844385.pdf"
 			(at 271.78 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -6528,7 +6528,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C966149"
+		(property "LCSC" "C844385"
 			(at 271.78 252.73 90)
 			(hide yes)
 			(show_name no)
@@ -6673,7 +6673,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C966149.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C844385.pdf"
 			(at 271.78 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -6694,7 +6694,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C966149"
+		(property "LCSC" "C844385"
 			(at 271.78 262.89 90)
 			(hide yes)
 			(show_name no)
@@ -7028,7 +7028,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258253"
+		(property "LCSC" "C184383"
 			(at 243.84 260.35 0)
 			(hide yes)
 			(show_name no)
