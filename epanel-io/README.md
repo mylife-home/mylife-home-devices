@@ -67,7 +67,7 @@
 - Farnell 3705470 : 8 fiches 5 voies
 - Farnell 2671262 : 4 bases 3 voies
 - Farnell 3705456 : 4 fiches 3 voies
-- RS 7495840 : 2 CNMB/6V/KIT
+- Farnell 3954264 : 2 CNMB/6V/KIT (RS 7495840 : 2 CNMB/6V/KIT)
 
 ### Materiel :
 
