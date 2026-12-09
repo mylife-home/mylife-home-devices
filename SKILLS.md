@@ -15,16 +15,33 @@ notes) stays in French.
 - **Vincent is a software engineer, not an electronics engineer.** State the
   reasoning, the numbers and the datasheet limit behind a change, not just the
   conclusion. Flag anything that touches mains wiring explicitly.
+- **An order cannot be taken back.** A board is paid for, waited for, and
+  wrong on arrival, whatever the files looked like on screen. Order files get
+  the most cautious reading of any work here: change the least that does the
+  job, say what each flag is for, and check the result against something that
+  was really manufactured rather than against reasoning.
 - READMEs stay in French. This file stays in English.
 
 ## Toolchain
 
-Nothing KiCad is installed on the workstation. `kicad-cli` runs in a container
-pinned to the version that wrote the files.
+Nothing KiCad is installed on the workstation. `kicad-cli` runs in a container.
+Version 10 reads every generation present here, so one image covers the whole
+repository.
 
 ```bash
-docker pull kicad/kicad:8.0   # kicad-cli 8.0.9
+docker pull kicad/kicad:10.0   # kicad-cli 10.0.8
 ```
+
+3D renders need the model library, which the image does not ship. Derive an
+image once:
+
+```bash
+printf 'FROM kicad/kicad:10.0\nUSER root\nRUN apt-get update && apt-get install -y --no-install-recommends kicad-packages3d && rm -rf /var/lib/apt/lists/*\nUSER kicad\n' | docker build -t kicad-cli-3d:10.0 -
+```
+
+Debian ships `kicad-packages3d` 9.0.2, 4.8 GB installed. The board files name
+their models through `${KICAD10_3DMODEL_DIR}`, which resolves to the same
+`/usr/share/kicad/3dmodels`, so the version gap does not matter.
 
 ```bash
 sudo pacman -S --needed poppler   # pdftoppm, to turn exported PDFs into PNGs
@@ -36,8 +53,8 @@ report every stock symbol as "library not included". Seeding a persistent
 `$HOME` with the stock tables removes that noise:
 
 ```bash
-docker run --rm -v "$KICAD_HOME:/h" --user "$(id -u):$(id -g)" kicad/kicad:8.0 \
-  sh -c 'mkdir -p /h/.config/kicad/8.0 && cp /usr/share/kicad/template/sym-lib-table /usr/share/kicad/template/fp-lib-table /h/.config/kicad/8.0/'
+docker run --rm -v "$KICAD_HOME:/h" --user "$(id -u):$(id -g)" kicad/kicad:10.0 \
+  sh -c 'mkdir -p /h/.config/kicad/10.0 && cp /usr/share/kicad/template/sym-lib-table /usr/share/kicad/template/fp-lib-table /h/.config/kicad/10.0/'
 ```
 
 Run `kicad-cli` with the repository mounted **read-only** and the output
@@ -47,7 +64,7 @@ directory mounted separately, so a stray command cannot modify a design:
 docker run --rm \
   -v "$PWD:/work:ro" -v "$OUTDIR:/out" -v "$KICAD_HOME:/h" \
   -w /work -e HOME=/h --user "$(id -u):$(id -g)" \
-  kicad/kicad:8.0 kicad-cli "$@"
+  kicad/kicad:10.0 kicad-cli "$@"
 ```
 
 ### Checks
@@ -77,16 +94,64 @@ kicad-cli pcb export svg --output /out/pcb.svg --page-size-mode 2 \
 
 Hierarchical projects export one PDF page per sheet, root sheet first.
 
+```bash
+kicad-cli pcb render --quality high --perspective -w 1600 -h 1200 \
+  --side top --rotate '-30,0,-20' --zoom 0.62 --floor --background opaque \
+  --output /out/3d.png <project>.kicad_pcb
+```
+
+Run that one against `kicad-cli-3d:10.0`. `--side` takes top, bottom, left,
+right, front and back; a plain `--side right --zoom 0.75` gives the edge-on
+view that shows what overhangs the board outline. Roughly 25 s per image.
+
+### Order files
+
+```bash
+scripts/jlcpcb-export.py epanel-io/v1.1/bottom/bottom.kicad_pcb
+```
+
+It writes `<board dir>/order/` holding three files and nothing else:
+`<board>-GERBER.zip`, `<board>-CPL.csv`, `<board>-BOM.csv`. The loose gerbers
+are staged, zipped and deleted, because every one of them reads back out of the
+archive unchanged. A subdirectory beside those three would mean an output they
+cannot produce.
+
+Both CSVs follow the order files already in the repository rather than what
+`kicad-cli` emits: CRLF line endings, quotes only around a field that holds a
+comma, no trailing zeros on the placement coordinates, and a footprint named
+without its library. Compare a new one against the newest committed order
+before sending it.
+
+The docstring of that script says what it reproduces and what it cannot.
+
+The CPL is computed with pcbnew, not `kicad-cli pcb export pos`, which places
+a part on its footprint anchor instead of the centre of its pads and does not
+mirror the angle of a part on the back. On `epanel-io/v1.1` that was 15 of 35
+parts out by up to 10.16 mm on the bottom board, and 40 of 132 turned 180
+degrees on the top board.
+
+Re-read the plugin before each order. What JLCPCB accepts moves, the plugin
+follows it, and the script here is a copy of the plugin frozen at the day it was
+written. The CPL placement maths alone has changed at least three times across
+the orders in this repository: `garden-box` (2022) sits on the footprint anchor,
+`epanel-energy-monitor` (2023) on a footprint bounding box, `gate-driver` (2025)
+on the centre of the pads. Nothing announces such a change; it only shows up as
+parts mounted in the wrong place. Compare `fabrication.py` against the script
+and check the rotation table at the JLCKicadTools URL the script names.
+
 ## File format versions
 
-The repository mixes three KiCad generations. `kicad-cli` 8.0 **reads** all of
-them, so checks and renders are safe everywhere. **Saving** through KiCad 8
-migrates the file and rewrites it entirely, which produces a repository-wide
-diff and loses the ability to open it in the original version.
+The repository mixes four KiCad generations. `kicad-cli` 10.0 **reads** all of
+them, so checks and renders are safe everywhere. **Saving** through a newer
+KiCad migrates the file and rewrites it entirely, which produces a
+repository-wide diff and loses the ability to open it in the original version.
+`epanel-io/v1.1` went through that on purpose; the other projects follow once
+it is finished, not before.
 
 | Project | Schematic version | KiCad |
 |---|---|---|
-| `epanel-io/` (all) | 20211123 | 6 |
+| `epanel-io/v1.1` | 20260306 | 10 |
+| `epanel-io/` (v1 and prototypes) | 20211123 | 6 |
 | `epanel-energy-monitor/v1.1` | 20230121 | 7 |
 | `epanel-energy-monitor/v1` and prototypes | 20211123 | 6 |
 | `gate-driver/v1` | 20231120 | 8 |
@@ -98,7 +163,7 @@ Two ways to change a design, to be chosen explicitly per task:
   KiCad. Netlist-level changes (adding a component, moving a net) are doable
   but laborious and error-prone, so every hand edit is followed by an ERC run
   and a render.
-- **Migrate to KiCad 8** and edit normally. Honest big diff, one-time cost per
+- **Migrate to KiCad 10** and edit normally. Honest big diff, one-time cost per
   project, and the file can no longer be opened by an older KiCad.
 
 ## Known trap: CRLF
@@ -135,8 +200,8 @@ The `<id>` is on the Farnell product page. Read the result with `pdftotext
 Two warning classes are expected on these files and are not defects:
 
 - `Symbol 'X' has been modified in library 'Y'` — the symbol cached in the
-  schematic differs from KiCad 8's stock library. The cached copy is what gets
-  built, so this is cosmetic.
+  schematic differs from the stock library. The cached copy is what gets built,
+  so this is cosmetic.
 - `Symbol 'Conn_01x03_Male' not found in symbol library 'Connector'` — renamed
   in KiCad's stock library since these files were drawn.
 
@@ -146,8 +211,9 @@ reports.
 
 ## Editing values by hand
 
-Hand-editing the KiCad 6 S-expression keeps the files openable in KiCad 6 and
-the diff readable, instead of letting kicad-cli migrate the format.
+On the projects still in KiCad 6, hand-editing the S-expression keeps the files
+openable in KiCad 6 and the diff readable, instead of letting kicad-cli migrate
+the format.
 
 A value lives in two places that must stay consistent: the symbol's `Value`
 property in the sheet file, and the per-instance entry in the root sheet's
