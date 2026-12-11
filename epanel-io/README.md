@@ -63,9 +63,9 @@
 
 - JLCPCB `v1.1/bottom/order/` : 5 PCB, 2 assemblés
 - JLCPCB `v1.1/top/order/` : 5 PCB, 2 assemblés
-- Farnell 2671264 : 8 bases 5 voies
+- Farnell 3705298 : 8 bases 5 voies
 - Farnell 3705470 : 8 fiches 5 voies
-- Farnell 2671262 : 4 bases 3 voies
+- Farnell 3705274 : 4 bases 3 voies
 - Farnell 3705456 : 4 fiches 3 voies
 - Farnell 3954264 : 2 CNMB/6V/KIT (RS 7495840 : 2 CNMB/6V/KIT)
 
@@ -76,14 +76,13 @@
   - CNMB/6V/KIT https://fr.rs-online.com/web/p/boitiers-rail-din/7495840
   - V = aéré des deux côtés, /2 = ouvertures borniers des deux côtés
   - Position horizontale A = 86.5 x 103 mm, soit exactement le contour actuel : la carte ne peut pas grandir
-  - Hauteur libre au-dessus de la carte A : 30.1 mm (corps bornier 8.6 mm, fiche enfichée 15 mm)
 - MOSFET : C693297 (VBsemi, IRF830 rebadgé, plusieurs morts à la livraison) -> C3288152
   (Vishay IRF830STRLPBF), même TO-263, aucun changement de PCB
-- Borniers enfichables :
-  - Bornier 3 voies : https://fr.farnell.com/phoenix-contact/1792252/fiche-male-90deg-ci-3v-5-08mm/dp/3705456
-  - Base 3 voies : https://fr.farnell.com/en-FR/phoenix-contact/mstb-2-5-3-g-5-08/terminal-block-header-3pos-r-a/dp/2671262
-  - Bornier 5 voies : https://fr.farnell.com/phoenix-contact/1792278/fiche-male-90deg-ci-5v-5-08mm/dp/3705470
-  - Base 5 voies : https://fr.farnell.com/phoenix-contact/1759046/bornier-header-5-voies-90-traversant/dp/2671264
+- Borniers enfichables, système COMBICON MSTB 2,5, pas 5.08 mm :
+  - Fiche 3 voies : https://fr.farnell.com/phoenix-contact/1792252/fiche-male-90deg-ci-3v-5-08mm/dp/3705456
+  - Fiche 5 voies : https://fr.farnell.com/phoenix-contact/1792278/fiche-male-90deg-ci-5v-5-08mm/dp/3705470
+  - Base 3 voies : https://fr.farnell.com/phoenix-contact/1755749/header-vertical-5-08mm-3way/dp/3705274
+  - Base 5 voies : https://fr.farnell.com/phoenix-contact/1755765/connector-header-tht-5-08mm-5way/dp/3705298
 
 ### Modifications électriques
 
