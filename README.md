@@ -19,6 +19,7 @@ MyLife Home devices
 - [Fairy lights](fairy-lights/README.md): :white_check_mark: guirlande de noël
 - [Heater driver](heater-driver/README.md): :question: pilote de radiateur
 - [Deco light](deco-light/README.md): :question: Lumière de décoration
+- [Reset box](reset-box/README.md): :hourglass: Coupure secteur courte pour redémarrer un appareil
 
 ## Notes
 - Tutorial KiCad: https://www.youtube.com/playlist?list=PLuQznwVAhY2WA4CIf3_aB_e8hRCSbQuUp
